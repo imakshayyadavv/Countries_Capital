@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="select-countries">
+        <select id="Countries" onchange="showCountry()">
+            <option value="">---Select Country here---</option>
+            <option value="Brazil">Brazil</option>
+            <option value="Russia">Russia</option>
+            <option value="India">India</option>
+            <option value="China">China</option>
+            <option value="South Africa">South Africa</option>
+        </select>
+
+        
+
+        <select id="Capitals" onchange="showCapital()">
+            <option value="">---Select Capital here---</option>
+            <option value="brasilia">Brasilia</option>
+            <option value="moscow">Moscow</option>
+            <option value="new Delhi">New Delhi</option>
+            <option value="beijing">Beijing</option>
+            <option value="cape town">Cape Town</option>
+        </select>
+
+        </div>
+
+        <div class="data">
+            <p id="CountryOutput"></p>
+            <p id="CapitalOutput"></p>
+        </div>
+       
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
